@@ -20,6 +20,8 @@
     "custom-property-pattern": null,
     "declaration-block-no-duplicate-properties": null,
     "declaration-block-no-shorthand-property-overrides": null,
+    "declaration-block-single-line-max-declarations": null,
+    "declaration-property-value-no-unknown": null,
     "function-no-unknown": [
       true,
       {
