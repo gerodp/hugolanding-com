@@ -1,0 +1,26 @@
+[readMore]
+other = 'Leer más'
+
+[previous]
+other = 'Anterior'
+
+[next]
+other = 'Siguiente'
+
+[minRead]
+other = 'min de lectura'
+
+[noPosts]
+other = 'Todavía no hay artículos aquí.'
+
+[postsAbout]
+other = 'Artículos sobre'
+
+[allLabel]
+other = 'Todos'
+
+[lastUpdated]
+other = 'Última actualización:'
+
+[backToHome]
+other = 'Volver al inicio'

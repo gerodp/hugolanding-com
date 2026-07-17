@@ -1,0 +1,128 @@
+baseURL = 'https://hugolanding.com/'
+
+title = 'Hugo Landing Skill'
+theme = 'landing'
+
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = false
+
+# SEO Configuration
+enableRobotsTXT = true
+# Uses git commit dates for lastmod. Enable once the repo has at least one commit.
+# enableGitInfo = true
+
+disablePathToLower = false
+removePathAccents = true
+
+# Sitemap configuration
+[sitemap]
+  changefreq = 'weekly'
+  priority = 0.5
+
+# RSS configuration
+[outputFormats]
+  [outputFormats.RSS]
+    mediatype = "application/rss"
+    baseName = "feed"
+
+[outputs]
+  home = ['HTML', 'RSS']
+  section = ['HTML', 'RSS']
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.parser]
+      wrapStandAloneImageWithinParagraph = false
+      [markup.goldmark.parser.attribute]
+        block = true
+        title = true
+
+[imaging]
+  anchor = 'Smart'
+  bgColor = '#ffffff'
+  hint = 'photo'
+  quality = 85
+  resampleFilter = 'box'
+
+# Language configuration.
+# To add languages, run scripts/add-language.sh or copy this block —
+# see the hugo-landing skill's reference/multilingual.md.
+[languages]
+  [languages.en]
+    languageName = 'English'
+    contentDir = 'content/en'
+    weight = 1
+    [languages.en.menus]
+      [[languages.en.menus.main]]
+        name = 'Home'
+        pageRef = '/'
+        weight = 10
+      [[languages.en.menus.main]]
+        name = 'How it works'
+        url = '/#method'
+        weight = 20
+      [[languages.en.menus.main]]
+        name = 'Features'
+        url = '/#features'
+        weight = 30
+
+[params]
+  # Brand shown in the header (falls back to the site title)
+  brandName = 'Hugo Landing Skill'
+  description = 'A Claude Code skill for building landing pages with Hugo. Markdown content, static HTML ready to serve from a CDN. No WordPress, no server, at a fraction of the cost.'
+
+  # Default blog author (post front matter `author` overrides these)
+  author = 'Hugo Landing Skill'
+  # authorImage = 'images/author.jpg'          # theme asset path (themes/landing/assets/ or assets/)
+
+  # No contactEmail/bookCallUrl: this site's only CTA is the GitHub link (see social.github below).
+
+  # logo = 'images/logo.png'                   # static path, used in Organization JSON-LD
+  # shareImage = 'images/share.jpg'            # theme asset path, default OpenGraph/Twitter image
+  themeColor = '#0a0a0f'
+  # No googleFont: this site uses system monospace fonts only (see tailwind.config.js).
+
+  [params.social]
+    github = 'https://github.com/gerodp/hugo-landing-skill'
+
+  # No [params.jsonld] Person entity: this is a product/company site (Organization JSON-LD only).
+
+  # Analytics (production builds only). provider: umami | plausible | ga4
+  [params.analytics]
+    provider = 'umami'
+    id = 'dfa9ef8b-dce6-4817-bd55-9cc6f4497a6e'
+    host = 'https://umami.iafacturas.es'
+
+  [params.footer]
+    copyright = 'Open source · MIT license · Built with Hugo and this very skill'
+    [[params.footer.links]]
+      name = 'GitHub'
+      url = 'https://github.com/gerodp/hugo-landing-skill'
+    [[params.footer.links]]
+      name = 'By Fractionalcto.es'
+      url = 'https://fractionalcto.es'
+
+# Floor: this theme uses the layouts structure introduced in Hugo 0.146
+[module]
+  [module.hugoVersion]
+    extended = false
+    min = '0.146.0'
+
+# --- added by add-language.sh: translate menu names below ---
+[languages.es]
+  languageName = 'Español'
+  contentDir = 'content/es'
+  weight = 2
+  [languages.es.menus]
+    [[languages.es.menus.main]]
+      name = 'Inicio'
+      pageRef = '/'
+      weight = 10
+    [[languages.es.menus.main]]
+      name = 'Cómo funciona'
+      url = '/#method'
+      weight = 20
+    [[languages.es.menus.main]]
+      name = 'Funcionalidades'
+      url = '/#features'
+      weight = 30

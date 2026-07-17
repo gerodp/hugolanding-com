@@ -1,0 +1,8 @@
+{
+  "name": "Hugo Landing Skill",
+  "short_name": "Hugo Landing Skill",
+  "icons": [],
+  "theme_color": "#0a0a0f",
+  "background_color": "#0a0a0f",
+  "display": "standalone"
+}
