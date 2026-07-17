@@ -58,12 +58,12 @@ removePathAccents = true
         pageRef = '/'
         weight = 10
       [[languages.en.menus.main]]
-        name = 'How it works'
-        url = '/#method'
-        weight = 20
-      [[languages.en.menus.main]]
         name = 'Features'
         url = '/#features'
+        weight = 20
+      [[languages.en.menus.main]]
+        name = 'How it works'
+        url = '/#method'
         weight = 30
 
 [params]
@@ -119,10 +119,10 @@ removePathAccents = true
       pageRef = '/'
       weight = 10
     [[languages.es.menus.main]]
-      name = 'Cómo funciona'
-      url = '/#method'
-      weight = 20
-    [[languages.es.menus.main]]
       name = 'Funcionalidades'
       url = '/#features'
+      weight = 20
+    [[languages.es.menus.main]]
+      name = 'Cómo funciona'
+      url = '/#method'
       weight = 30
